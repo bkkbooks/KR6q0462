@@ -21,7 +21,7 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0462_000.yaml, hash: 'sha256:0593e235385c3acdbc91a25029f4a4bb983090b5943f59720e047b2ce2eaf5d0'}
+  - {seq: 0, filename: KR6q0462_000.yaml, hash: 'sha256:216a085a26a47dc27064da9fed9a8d0c49f86161d4fbaa8e3e496d622ddd36a9'}
   - {seq: 1, filename: KR6q0462_001.yaml, hash: 'sha256:35fa161bf3e8de0b48b6c1d08ca47fadfb80a895a6cf5d6117c02baf6e709ed1'}
   - {seq: 2, filename: KR6q0462_002.yaml, hash: 'sha256:1e72088f0da772e177d37607f9b0f1d332a2fb5686f4caa9e2eed9cc146650de'}
   - {seq: 3, filename: KR6q0462_003.yaml, hash: 'sha256:a24b322ed05ec2a8cc94ecabeb3c70e194cf5ebed7b17d361cc5c0a170795062'}
@@ -33,7 +33,7 @@ assets:
   - {seq: 9, filename: KR6q0462_009.yaml, hash: 'sha256:cc95e4cbab3fdd6ccad976d325032ad184f3eed2a3b8bf88dc61f727339f3742'}
   - {seq: 10, filename: KR6q0462_010.yaml, hash: 'sha256:0e38a8e6b599321949fec35793151fc47e5a0af89ef6160ed21a688ec3e1e79b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0462_000.markers.yaml, hash: 'sha256:f62ed06a0a6822cb2a9512e4ad02c170f77227275c2acb71f51d84c3593427f5'}
+  - {seq: 0, role: markers, filename: assets/KR6q0462_000.markers.yaml, hash: 'sha256:bea1af0031998acc3c2f2777ccb26711153885204d5cd10bb9604d9e2a0906b0'}
   - {seq: 1, role: markers, filename: assets/KR6q0462_001.markers.yaml, hash: 'sha256:baa853b7caf4ed90cec2a57f243651e71f9912d532e7d333bf48ce90ffda313f'}
   - {seq: 2, role: markers, filename: assets/KR6q0462_002.markers.yaml, hash: 'sha256:5f218a986d263ffdef2ad3a879f00e63018e2f82f3747892a51a63f382ec54f7'}
   - {seq: 3, role: markers, filename: assets/KR6q0462_003.markers.yaml, hash: 'sha256:258d6d1d2408a0bef4ff6a3752e493c7bf0a561f6be22266bb5e6aa916063622'}
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0462_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 開堂疏
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0462_J_000-mulu-2
     span:
-    - front
+    - body
     - 423
     - 423
   label: 目次
@@ -2545,7 +2545,7 @@ table_of_contents:
   label: 自題豫辭三偈
   type: mulu
   level: 1
-hash: sha256:062000d2a0c82b7bddfd8470749d6d7c630f265675d34a44416efae38cb84ded
+hash: sha256:d54ac1ac4781e15a76f5c1d4849a842f2aea5593789a44c5f09dc47c7c2286cb
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
